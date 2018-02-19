@@ -4,9 +4,9 @@
   * Service receives select => *Movie files*
   * In => *Any application*
 * Drag & drop a *Run shell script* action
-* Shell => `bin/bash`
-* Pass input => *as argument*
-* Copy the following code in the input :
+  * Shell => `bin/bash`
+  * Pass input => *as argument*
+  * Copy the following code in the input :
 
 ```shell
 # Change "/projects/go/bin/subify" by the path of your downloaded binary
